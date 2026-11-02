@@ -27,7 +27,7 @@ For more context, code and pdfs, please check [the talk page](https://zeta-two.c
 [SEC-T 2018 Talk: Fun with symbolic execution](2018/sec-t) - A talk about symbolic exection and examples on how to use it.  
 [PasswordsCon 2018: Protecting medical data with passwordless authentication](2018/passwordscon) - A talk about how we do authentication and identification at KRY/LIVI.  
 [Talk at Detectify: From Zero to Zero Day](2018/detectify-hacker-school) - A talk about my background how to get into security and an RCE in GitHub.  
-[Talk at Google Stockholm: From Overflow to Shell](2018/google-exploites) - A presentation about the basics of binary exploitation.  
+[Talk at Google Stockholm: From Overflow to Shell](2018/google-exploits) - A presentation about the basics of binary exploitation.  
 [Talk at Försäkringsföreningen: Hacking som utbildning och tävling](2018/insurance-association) - A talk about CTFs and how to use them for security training.  
 
 ## 2017
